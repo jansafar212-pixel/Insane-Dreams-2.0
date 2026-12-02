@@ -26,6 +26,17 @@ biome's existing sprite library per `GRAPHICS_BIBLE.md`. Record the spatial
 gate result separately from technical tests and Android verification. Level 2's
 redesign is the immediate priority for this procedure.
 
+## Mandatory owner-playtest access — one application only
+
+**Hard rule: Keep all owner-playtest content inside the normal AKUMU 2 development application. Do not build separate preview apps, standalone playtest APKs with different application IDs, or parallel installations unless the owner explicitly requests one.**
+
+- Every new or revised graybox, test arena, encounter profile, or gameplay feature awaiting owner verification must be directly accessible from the main game's development menu through a clearly labeled preview or test entry.
+- Development previews may remain excluded from normal campaign progression, unlocks, rewards, and public release builds. Preserve campaign saves and progression; isolate preview state within the same application where necessary.
+- Reuse the normal application ID, signing configuration, build pipeline, and existing menu/navigation architecture. Provide an updated main-game Android APK that installs as the normal game update.
+- Expose relevant preview settings and loadouts, and provide Retry and Return to Main Menu. Do not require the owner to open Unity, install another application, or manually launch a scene.
+- Before handing off a sprint for playtesting, verify the actual menu-to-preview route, retry/return flow, campaign isolation, and APK packaging. An Editor-only fixture or a standalone preview APK does not satisfy owner-playtest accessibility.
+- Apply this rule to Level 6 and all subsequent levels. The Level 6 isolated application from Sprint 0074 is not the standard for future work.
+
 ## Mandatory quality gate — verify before expanding
 
 **Hard rule: Do not start implementing the next new gameplay feature, weapon, enemy archetype, hazard, movement mechanic, major UI system or level until the previous addition has passed its acceptance and regression tests.** Apply this to materially changed features as well as entirely new ones. This rule supersedes sprint-number pressure and the temptation to batch unverified features.
