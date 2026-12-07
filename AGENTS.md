@@ -12,6 +12,16 @@
 - Run relevant Unity Edit/Play Mode tests after code changes. Distinguish automated checks and controlled captures from human gameplay or Android-device verification.
 - Do not stage, commit or push unless explicitly requested.
 
+## Mandatory owner-intent and reference fidelity — no unauthorized improvisation
+
+**Hard rule: Exercise autonomy over implementation, not over product requirements or artistic direction. Do not invent requirements, silently expand scope, or present an inference as an owner decision.**
+
+- Explicit owner requirements and approved project guidance override inferred preferences. Preserve previously approved work unless explicitly authorized to change it.
+- Treat each reference strictly according to its stated purpose. For music, a melody reference authorizes use of the melody as specified, not automatic adoption of instrumentation, orchestration, tempo, mood, arrangement, or other reference characteristics. Apply the same separation to visual, gameplay, and other references.
+- When a consequential requirement is unspecified or ambiguous, identify the gap and distinguish proposed options from approved decisions. Obtain owner approval before implementing major unrequested design changes; continue independent, reversible work within the approved scope where possible. Minor reversible polish consistent with established direction remains permitted.
+- Verify source material and existing implementation before making factual claims. Never invent source details, owner approval, implementation status, test results, or evidence. Clearly label assumptions, unverified claims, and pending verification.
+- In sprint handoffs, explicitly report consequential assumptions, deviations from instructions, unresolved decisions, and verification limits. Do not silently substitute the agent's preferences for the owner's intent.
+
 ## Level-design implementation order (mandatory)
 
 Follow the spatial-first gate in `LEVEL_DESIGN_BIBLE.md` for **every** new or
